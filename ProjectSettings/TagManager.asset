@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - EnemyBullet
+  - Boss
+  - BossBullet
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BackGround
+    uniqueID: 942895543
+    locked: 0
+  - name: Enemy
+    uniqueID: 3494939125
+    locked: 0
+  - name: Player
+    uniqueID: 2351865753
+    locked: 0
+  - name: Boss
+    uniqueID: 2316932337
+    locked: 0
+  - name: EnemyBullet
+    uniqueID: 2964445095
+    locked: 0
+  - name: BossBullet
+    uniqueID: 899151359
+    locked: 0
+  - name: Particle
+    uniqueID: 865086645
+    locked: 0
+  - name: HPUI
+    uniqueID: 446728497
+    locked: 0
+  - name: UI
+    uniqueID: 3989121081
+    locked: 0
